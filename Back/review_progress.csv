@@ -1,0 +1,14 @@
+path,source,decision,destination
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Fake\img010939.jpg,Fake,Keep,C:\Users\Ce PC\Desktop\ArtVerify\Back\curated_dataset\ai_generated\fake_img010939.jpg
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Real\dc42e3f5c2f6e5d8e19293454cd9250bc.jpg,Real,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Fake\img010334.jpg,Fake,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Real\b62b27c3663ec547fe0d81fcc18fe50ac.jpg,Real,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Fake\img009089.jpg,Fake,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Fake\img015774.jpg,Fake,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Fake\img010703.jpg,Fake,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Fake\img008426.jpg,Fake,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Real\899796bff27dfec522ff08f5f38f936fc.jpg,Real,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Fake\img017073.jpg,Fake,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Fake\img011396.jpg,Fake,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Fake\img009787.jpg,Fake,Reject,
+C:\Users\Ce PC\Desktop\ArtVerify\Back\Fake\img009255.jpg,Fake,Reject,

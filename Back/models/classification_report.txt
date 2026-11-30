@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+ai_generated       1.00      1.00      1.00        15
+      edited       0.95      1.00      0.97        18
+    original       1.00      1.00      1.00       307
+
+    accuracy                           1.00       340
+   macro avg       0.98      1.00      0.99       340
+weighted avg       1.00      1.00      1.00       340

@@ -1,0 +1,42 @@
+
+ARTVERIFY - MOBILENETV2 RESULTS
+================================
+
+Architecture: MobileNetV2
+Input size: 224x224
+Batch size: 32
+
+Training images: 2176
+Validation images: 384
+Testing images: 279
+
+Selected checkpoint: Phase 2
+
+TEST RESULTS
+------------
+
+Accuracy:  0.9534
+Precision: 0.9500
+Recall:    0.9568
+F1-score:  0.9534
+
+Test Loss: 0.1444
+
+CONFUSION MATRIX
+----------------
+
+[[133   7]
+ [  6 133]]
+
+CLASSIFICATION REPORT
+---------------------
+
+              precision    recall  f1-score   support
+
+        Fake     0.9568    0.9500    0.9534       140
+        Real     0.9500    0.9568    0.9534       139
+
+    accuracy                         0.9534       279
+   macro avg     0.9534    0.9534    0.9534       279
+weighted avg     0.9534    0.9534    0.9534       279
+

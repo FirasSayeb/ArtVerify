@@ -1,0 +1,188 @@
+ARTVERIFY - ERROR ANALYSIS
+==========================
+
+Total test images: 300
+Misclassified: 36
+AI predicted as original: 34
+Original predicted as AI: 2
+
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0022.jpg
+True: ai_generated
+Predicted: original
+Confidence: 51.47%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0027.jpg
+True: ai_generated
+Predicted: original
+Confidence: 67.73%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0034.jpg
+True: ai_generated
+Predicted: original
+Confidence: 96.42%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0074.jpg
+True: ai_generated
+Predicted: original
+Confidence: 52.87%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0094.jpg
+True: ai_generated
+Predicted: original
+Confidence: 62.67%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0193.jpg
+True: ai_generated
+Predicted: original
+Confidence: 78.03%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0259.jpg
+True: ai_generated
+Predicted: original
+Confidence: 55.43%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0274.jpg
+True: ai_generated
+Predicted: original
+Confidence: 82.37%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0436.jpg
+True: ai_generated
+Predicted: original
+Confidence: 61.77%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0447.jpg
+True: ai_generated
+Predicted: original
+Confidence: 72.31%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0450.jpg
+True: ai_generated
+Predicted: original
+Confidence: 67.46%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0462.jpg
+True: ai_generated
+Predicted: original
+Confidence: 51.09%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0465.jpg
+True: ai_generated
+Predicted: original
+Confidence: 80.17%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0474.jpg
+True: ai_generated
+Predicted: original
+Confidence: 53.16%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0482.jpg
+True: ai_generated
+Predicted: original
+Confidence: 66.57%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0527.jpg
+True: ai_generated
+Predicted: original
+Confidence: 69.44%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0531.jpg
+True: ai_generated
+Predicted: original
+Confidence: 83.83%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0600.jpg
+True: ai_generated
+Predicted: original
+Confidence: 78.95%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0602.jpg
+True: ai_generated
+Predicted: original
+Confidence: 89.54%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0604.jpg
+True: ai_generated
+Predicted: original
+Confidence: 50.98%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0609.jpg
+True: ai_generated
+Predicted: original
+Confidence: 98.65%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0613.jpg
+True: ai_generated
+Predicted: original
+Confidence: 68.53%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0664.jpg
+True: ai_generated
+Predicted: original
+Confidence: 60.54%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0674.jpg
+True: ai_generated
+Predicted: original
+Confidence: 65.40%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0678.jpg
+True: ai_generated
+Predicted: original
+Confidence: 67.95%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0720.jpg
+True: ai_generated
+Predicted: original
+Confidence: 76.80%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0775.jpg
+True: ai_generated
+Predicted: original
+Confidence: 72.73%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0807.jpg
+True: ai_generated
+Predicted: original
+Confidence: 69.24%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0811.jpg
+True: ai_generated
+Predicted: original
+Confidence: 87.16%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0845.jpg
+True: ai_generated
+Predicted: original
+Confidence: 82.30%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0879.jpg
+True: ai_generated
+Predicted: original
+Confidence: 97.44%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0913.jpg
+True: ai_generated
+Predicted: original
+Confidence: 63.88%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0915.jpg
+True: ai_generated
+Predicted: original
+Confidence: 61.37%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0947.jpg
+True: ai_generated
+Predicted: original
+Confidence: 62.29%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\original\original_0074.jpg
+True: original
+Predicted: ai_generated
+Confidence: 68.73%
+--------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\original\original_0702.jpg
+True: original
+Predicted: ai_generated
+Confidence: 53.81%

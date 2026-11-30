@@ -1,0 +1,224 @@
+ARTVERIFY - MISCLASSIFIED IMAGES
+================================
+
+Total test images: 300
+Correct predictions: 264
+Incorrect predictions: 36
+Accuracy: 88.00%
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0022.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.514708
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0027.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.677315
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0034.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.964154
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0074.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.528689
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0094.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.626667
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0193.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.780284
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0259.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.554323
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0274.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.823693
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0436.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.617695
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0447.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.723148
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0450.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.674631
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0462.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.510868
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0465.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.801738
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0474.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.531595
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0482.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.665711
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0527.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.694361
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0531.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.838291
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0600.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.789531
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0602.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.895396
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0604.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.509844
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0609.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.986482
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0613.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.685260
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0664.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.605391
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0674.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.654042
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0678.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.679512
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0720.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.768013
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0775.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.727258
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0807.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.692434
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0811.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.871575
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0845.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.823018
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0879.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.974372
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0913.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.638823
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0915.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.613657
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\ai_generated\ai_generated_0947.jpg
+True label: ai_generated
+Predicted label: original
+AI probability: 0.622859
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\original\original_0074.jpg
+True label: original
+Predicted label: ai_generated
+AI probability: 0.312740
+
+------------------------------------------
+Image: C:\Users\Ce PC\Desktop\ArtVerify\Back\dataset_split\test\original\original_0702.jpg
+True label: original
+Predicted label: ai_generated
+AI probability: 0.461898
+
